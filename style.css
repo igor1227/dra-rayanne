@@ -244,10 +244,21 @@ button {
   margin-bottom: 32px;
 }
 
-/* 1. HERO (foto no topo no mobile) */
+/* 1. HERO (nome e foto no topo no mobile) */
 .hero {
-  padding: 20px 0 56px;
+  padding: 22px 0 56px;
   background-color: var(--surface-white);
+}
+
+.top-brand {
+  margin: 0 0 18px;
+  padding-right: 56px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2.6vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink);
 }
 
 .hero__grid {
